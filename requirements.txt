@@ -49,7 +49,7 @@ pandas==3.1.1
 pathspec==1.1.1
 pillow==13.0.0
 platformdirs==4.14.9
-pydantic==2.14.3
+pydantic==2.14.4
 pydantic_core==2.50.4
 Pygments==2.21.0
 pymdown-extensions==13.1.2
