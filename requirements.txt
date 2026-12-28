@@ -53,7 +53,7 @@ pydantic==2.14.4
 pydantic_core==2.50.5
 Pygments==2.21.0
 pymdown-extensions==14.0.1
-pyparsing==3.3.3
+pyparsing==3.3.4
 python-dateutil==4.0.0
 python-docx==1.2.0
 python-dotenv==1.2.4
